@@ -60,4 +60,7 @@ div.uu-footer__bottom-col2{order:3}
 .uu-footer .uu-social-list img {filter:invert(1);height:18px;vertical-align:middle}
 .uu-footer a:focus-visible {outline:2px solid white;outline-offset:3px;box-shadow:none}
 .uu-footer .legal a:hover {text-decoration:underline}
+@media (forced-colors:active) {
+ .uu-footer .uu-social-list img {background:white;filter:none}
+}
 @media print {.uu-footer {display:none}}

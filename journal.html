@@ -132,6 +132,7 @@ for (const button of document.querySelectorAll('.mast button')) {
 <a href="courses.html">Courses &amp; Research Opportunities</a>
 <a class="subitem" href="courses.html#sri">Undergraduate research</a>
 <a href="seminar.html">Math Biology Seminar</a>
+<a href="archive.html" class="subitem">Seminar archive</a>
 <a href="journal.html" aria-current="page">Journal Club</a>
 <a href="index.html#group-meetings">Group meetings</a>
 <a href="biophysics.html" class="subitem">Biophysics &amp; Stochastics</a>
@@ -195,7 +196,7 @@ links.closest('nav').addEventListener('keydown', event => {
 <p>These schedules include planned sessions, cancellations and breaks. Some terms and paper titles are missing from the original records.</p>
 <div id="club-terms">
 <details id="spring2026"><summary>Spring 2026</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 27</strong></div><div>Writing activity: getting started</div></li>
 <li><div class="club-date"><strong>February 3</strong></div><div><cite>What geometric visual hallucinations tell us about the visual cortex</cite><small>Bressloff, P. C., Cowan, J. D., Golubitsky, M., Thomas, P. J., &amp; Wiener, M. C. (2002). Neural computation, 14(3), 473-491.</small><div class="club-credits"><span><b>Presenter</b> Ryno</span></div></div></li>
 <li><div class="club-date"><strong>February 10</strong></div><div><div class="club-credits"><span><b>Presenter</b> Carrie</span></div></div></li>
@@ -212,7 +213,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2025"><summary>Fall 2025</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 8</strong></div><div>Reading Workshop</div></li>
 <li><div class="club-date"><strong>September 15</strong></div><div><cite>Multicontact statistics distinguish models of chromosome organization</cite><small>Harju, J., Messelink, J. J., &amp; Broedersz, C. P. (2025). Physical Review E, 111(1), 014403.</small><div class="club-credits"><span><b>Presenter</b> Matt</span></div></div></li>
 <li><div class="club-date"><strong>September 22</strong></div><div><cite>Accurate path integration in continuous attractor network models of grid cells</cite><small>Burak, Y., &amp; Fiete, I. R. (2009). PLoS computational biology, 5(2), e1000291.</small><div class="club-credits"><span><b>Presenter</b> Ryno</span></div></div></li>
@@ -229,7 +230,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2025"><summary>Spring 2025</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 22</strong></div><div>Canceled</div></li>
 <li><div class="club-date"><strong>January 29</strong></div><div><cite>What the frog&#x27;s eye tells the frog&#x27;s brain</cite><small>Lettvin, J. Y., Maturana, H. R., McCulloch, W. S., &amp; Pitts, W. H. (1959). Proceedings of the IRE, 47(11), 1940-1951. <a href="https://doi.org/10.1109/JRPROC.1959.287207">DOI 10.1109/JRPROC.1959.287207</a></small><div class="club-credits"><span><b>Presenter</b> Ryan</span></div></div></li>
 <li><div class="club-date"><strong>February 5</strong></div><div><cite>The perceptron: A model for brain functioning. i</cite><small>Block, H. D. (1962). Reviews of Modern Physics, 34(1), 123. <a href="https://doi.org/10.1103/RevModPhys.34.123">DOI 10.1103/RevModPhys.34.123</a></small><div class="club-credits"><span><b>Presenter</b> Ryno</span></div></div></li>
@@ -247,7 +248,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2024"><summary>Fall 2024</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 2</strong></div><div>Labor Day</div></li>
 <li><div class="club-date"><strong>September 9</strong></div><div><cite>The neuron as a direct data-driven controller.</cite><small>Moore, Jason J., et al. · Proceedings of the National Academy of Sciences 121.27 (2024): e2311893121.</small><div class="club-credits"><span><b>Presenter</b> Nicole</span></div></div></li>
 <li><div class="club-date"><strong>September 16</strong></div><div><cite>Periodic mortality events in predator-prey systems.</cite><small>Ives, Anthony R., Kevin Gross, and Vincent AA Jansen. · Ecology 81.12 (2000): 3330-3340.</small><div class="club-credits"><span><b>Presenter</b> Zoe</span></div></div></li>
@@ -265,7 +266,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2022"><summary>Fall 2022</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Aug 31</strong></div><div><cite>A mathematical model for IL-6-mediated, stem cell driven tumor growth and targeted treatment</cite><small>Nazari F, Pearson AT, Nör JE, Jackson TL (2018) PLoS Comput Biol 14(1): e1005920. <a href="https://doi.org/10.1371/journal.pcbi.1005920">DOI 10.1371/journal.pcbi.1005920</a></small><div class="club-credits"><span><b>Presenter</b> Montana</span></div></div></li>
 <li><div class="club-date"><strong>Sept 7</strong></div><div><cite>A pharmacokinetic formalism explicitly integrating the patient drug compliance</cite><small>Li J, Nekka F. J Pharmacokinet Pharmacodyn. 2007 Feb;34(1):115-39. doi: 10.1007/s10928-006-9036-y. Epub 2006 Oct 12. PMID: 17053982.</small><div class="club-credits"><span><b>Presenter</b> Anthony</span></div></div></li>
 <li><div class="club-date"><strong>Sept 14</strong></div><div><cite>A mathematical model and quantitative comparison of the small RNA circuit in the Vibrio harveyi and Vibrio cholerae quorum sensing systems</cite><small>Hunter GA, Vasquez FG, Keener JP. Phys Biol. 2013 Aug;10(4):046007. doi: 10.1088/1478-3975/10/4/046007. Epub 2013 Jul 3. PMID: 23820088.</small><div class="club-credits"><span><b>Presenter</b> Katie</span></div></div></li>
@@ -276,14 +277,14 @@ links.closest('nav').addEventListener('keydown', event => {
 <li><div class="club-date"><strong>Oct. 19</strong></div><div>Faculty talk!<div class="club-credits"><span><b>Presenter</b> Dr. Alla Borisyuk</span></div></div></li>
 <li><div class="club-date"><strong>Oct 26</strong></div><div><cite>Membrane binding-site density can modulate activation thresholds in enzyme systems</cite><small>Fogelson AL, Kuharsky AL. J Theor Biol. 1998 Jul 7;193(1):1-18. doi: 10.1006/jtbi.1998.0670. PMID: 9689939.</small><div class="club-credits"><span><b>Presenter</b> Sradha</span></div></div></li>
 <li><div class="club-date"><strong>Nov 2</strong></div><div><cite>Life at low Reynolds number</cite><small>E. M. Purcell, · American Journal of Physics 45, 3-11 (1977) <a href="https://doi.org/10.1119/1.10903">DOI 10.1119/1.10903</a></small><div class="club-credits"><span><b>Presenter</b> Parikshita</span></div></div></li>
-<li><div class="club-date"><strong>Nov 9</strong></div><div>J.F.C. Kingman, The coalescent, Stochastic Processes and their Applications, Volume 13, Issue 3, 1982, Pages 235-248, ISSN 0304-4149, <a href="https://doi.org/10.1016/0304-4149(82)90011-4.">DOI 10.1016/0304-4149(82)90011-4.</a> (https://www.sciencedirect.com/science/article/pii/0304414982900114)<div class="club-credits"><span><b>Presenter</b> Mac</span></div></div></li>
+<li><div class="club-date"><strong>Nov 9</strong></div><div>J.F.C. Kingman, The coalescent, Stochastic Processes and their Applications, Volume 13, Issue 3, 1982, Pages 235-248, ISSN 0304-4149, <a href="https://doi.org/10.1016/0304-4149(82)90011-4">DOI 10.1016/0304-4149(82)90011-4</a>.<div class="club-credits"><span><b>Presenter</b> Mac</span></div></div></li>
 <li><div class="club-date"><strong>Nov 16</strong></div><div><cite>Geometric visual hallucinations, Euclidean symmetry and the functional architecture of striate cortex</cite><small>Bressloff PC, Cowan JD, Golubitsky M, Thomas PJ, Wiener MC. Philos Trans R Soc Lond B Biol Sci. 2001 Mar 29;356(1407):299-330. doi: 10.1098/rstb.2000.0769. PMID: 11316482; PMCID: PMC1088430.</small><div class="club-credits"><span><b>Presenter</b> Colin</span></div></div></li>
 <li><div class="club-date"><strong>Nov 23</strong></div><div><div class="club-credits"><span><b>Presenter</b> Madison</span></div></div></li>
 <li><div class="club-date"><strong>Nov 30</strong></div><div>Party?</div></li>
 </ul>
 </details>
 <details id="spring2022"><summary>Spring 2022</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Jan 31</strong></div><div>Nobody</div></li>
 <li><div class="club-date"><strong>Feb 7</strong></div><div>Phosphoinositides and Rho Proteins Spatially Regulate Actin Polymerization to Initiate and Maintain Directed Movement in a One-Dimensional Model of a Motile Cell, Adriana T. Dawes and Leah Edelstein-Keshet (2007) Biophysical Journal Volume 92<div class="club-credits"><span><b>Presenter</b> Anil</span></div></div></li>
 <li><div class="club-date"><strong>Feb 14</strong></div><div>Nobody</div></li>
@@ -300,7 +301,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2021"><summary>Fall 2021</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Sept 17</strong></div><div><cite>Resilience through diversity: Loss of neuronal heterogeneity in epileptogenic human tissue renders neural networks more susceptible to sudden changes in synchrony.</cite><small>Rich, Scott, et al. · bioRxiv (2021).</small><div class="club-credits"><span><b>Presenter</b> Anil</span></div></div></li>
 <li><div class="club-date"><strong>Sept 24</strong></div><div><cite>Universal formula for extreme first passage statistics of diffusion.</cite><small>Lawley, Sean D. · Physical Review E 101.1 (2020): 012413.</small><div class="club-credits"><span><b>Presenter</b> Samantha</span></div></div></li>
 <li><div class="club-date"><strong>Oct 1</strong></div><div><cite>A mathematical model for quorum sensing in Pseudomonas aeruginosa.</cite><small>Dockery, Jack D., and James P. Keener. · Bulletin of Mathematical Biology 63.1 (2001): 95-116.</small><div class="club-credits"><span><b>Presenter</b> Patrick</span></div></div></li>
@@ -313,7 +314,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2020"><summary>Fall 2020</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Sept 3</strong></div><div><cite>Human Brain Networks Function in Connectome-Specific Harmonic Waves</cite><small>Atasoy, S., Donnelly, I. &amp; Pearson, J (2016) Nat Commun 7, 10340.</small><div class="club-credits"><span><b>Presenter</b> Andy</span></div></div></li>
 <li><div class="club-date"><strong>Sept 10</strong></div><div>Group discussion<div class="club-credits"><span><b>Presenter</b> Dr Keener</span></div></div></li>
 <li><div class="club-date"><strong>Sept 17</strong></div><div><cite>A Dynamic Model of the Type-2 Inositol Trisphosphate Receptor</cite><small>Sneyd, J., &amp; Dufour, J.F. (2002). Proceedings of the National Academy of Sciences of the United States of America 99(4), 2398–2403.</small><div class="club-credits"><span><b>Presenter</b> Keshav</span></div></div></li>
@@ -329,7 +330,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2020"><summary>Spring 2020</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 15</strong></div><div><cite>A Simple Model for Complex Dynamical Transitions in Epidemics</cite><small>Earn, D. J. D, Rohani, P., Bolker, B. M. &amp; Grenfell, B. T. (2000).</small><div class="club-credits"><span><b>Presenter</b> Alex</span> <span><b>Snacks</b> Eric</span></div></div></li>
 <li><div class="club-date"><strong>January 22</strong></div><div>No meeting</div></li>
 <li><div class="club-date"><strong>January 29</strong></div><div><cite>Concentration of urine in a central core model of the renal counterflow system</cite><small>Stephenson, J. L. (1972)</small><div class="club-credits"><span><b>Presenter</b> Keshav</span> <span><b>Snacks</b> Alex</span></div></div></li>
@@ -346,7 +347,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2019"><summary>Fall 2019</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>August 28</strong></div><div>No meeting</div></li>
 <li><div class="club-date"><strong>September 4</strong></div><div>No meeting</div></li>
 <li><div class="club-date"><strong>September 11</strong></div><div><cite>Diffusion with stochastic resetting</cite><small>Evans, M. R., &amp; Majumdar, S. N. (2011). Physical review letters, 106(16), 160601.</small><div class="club-credits"><span><b>Presenter</b> Claire</span> <span><b>Snacks</b> Ann</span></div></div></li>
@@ -365,7 +366,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2018"><summary>Fall 2018</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>August 31</strong></div><div>No meeting</div></li>
 <li><div class="club-date"><strong>September 7</strong></div><div>Berger, F., Klumpp, S., &amp; Lipowsky, R. (2018). Force-dependent unbinding rate of molecular motors from stationary optical trap data.<div class="club-credits"><span><b>Presenter</b> Jake</span> <span><b>Snacks</b> Trent</span></div></div></li>
 <li><div class="club-date"><strong>September 14</strong></div><div><cite>Evolution Arrests Invasions of Cooperative Populations</cite><small>Korolev, K. S. (2015). Physical Review Letters, 115(20).</small><div class="club-credits"><span><b>Presenter</b> Amanda</span> <span><b>Snacks</b> Jake</span></div></div></li>
@@ -384,7 +385,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2018"><summary>Spring 2018</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 29</strong></div><div><cite>A Moving Grid Finite Element Method for the Simulation of Pattern Generation by Turing Models on Growing Domains.</cite><small>Madzvamuse, A., Maini, P. K., &amp; Wathen, A. J. (2005).</small><div class="club-credits"><span><b>Presenter</b> Cody</span> <span><b>Snacks</b> Kimberly</span></div></div></li>
 <li><div class="club-date"><strong>February 12</strong></div><div><cite>First passage times for multiple particles with reversible target-binding kinetics.</cite><small>Grebenkov, D. S. (2017).</small><div class="club-credits"><span><b>Presenter</b> Jake</span> <span><b>Snacks</b> Cody</span></div></div></li>
 <li><div class="club-date"><strong>February 26</strong></div><div><cite>A modelling framework for understanding social insect foraging.</cite><small>Sumpter, D., &amp; Pratt, S. (2003).</small><div class="club-credits"><span><b>Presenter</b> Mitchell</span> <span><b>Snacks</b> Jake</span></div></div></li>
@@ -395,7 +396,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2017"><summary>Fall 2017</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 11</strong></div><div><cite>Conditional Cooperativity of Toxin - Antitoxin Regulation Can Mediate Bistability between Growth and Dormancy.</cite><small>Cataudella, et al.</small><div class="club-credits"><span><b>Presenter</b> Cody</span> <span><b>Snacks</b> Mitchell</span></div></div></li>
 <li><div class="club-date"><strong>September 18</strong></div><div><cite>Sniffers, buzzers, toggles and blinkers: dynamics of regulatory and signaling pathways in the cell.</cite><small>Tyson, et al.</small><div class="club-credits"><span><b>Presenter</b> Justin</span> <span><b>Snacks</b> Cody</span></div></div></li>
 <li><div class="club-date"><strong>September 25</strong></div><div><cite>The chemical basis of morphogenesis.</cite><small>Turing</small><div class="club-credits"><span><b>Presenter</b> Jacob</span> <span><b>Snacks</b> Justin</span></div></div></li>
@@ -408,7 +409,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2017"><summary>Spring 2017</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 18 (Wednesday)</strong></div><div><cite>Macrophage-tumour interactions: in vivo dynamics</cite><small>Byrne et al., 2004.</small><div class="club-credits"><span><b>Presenter</b> Liz</span> <span><b>Snacks</b> Paddy</span></div></div></li>
 <li><div class="club-date"><strong>January 23</strong></div><div><small>Not recorded</small></div></li>
 <li><div class="club-date"><strong>January 30</strong></div><div><small>Not recorded</small></div></li>
@@ -427,7 +428,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2016"><summary>Fall 2016</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 6</strong></div><div><cite>Decision making of the p53 network: Death by integration</cite><small>Li et al., 2011.</small><div class="club-credits"><span><b>Presenter</b> Liz</span> <span><b>Snacks</b> Emerson</span></div></div></li>
 <li><div class="club-date"><strong>September 13</strong></div><div><cite>A control engineering model of calcium regulation</cite><small>Christie et al., 2014.</small><div class="club-credits"><span><b>Presenter</b> Patrick</span> <span><b>Snacks</b> Liz</span></div></div></li>
 <li><div class="club-date"><strong>September 20</strong></div><div><cite>Evolutionary dynamics of feedback escape and the development of stem-cell–driven cancers</cite><small>Rodriguez-Brenes et al., 2011.</small><div class="club-credits"><span><b>Presenter</b> Paddy</span> <span><b>Snacks</b> Patrick</span></div></div></li>
@@ -442,7 +443,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2016"><summary>Spring 2016</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>February 1</strong></div><div><cite>Modelling fibrinolysis: 1D continuum models</cite><small>Bannish et al., 2014.</small><div class="club-credits"><span><b>Presenter</b> Katie</span> <span><b>Snacks</b> Maverick</span></div></div></li>
 <li><div class="club-date"><strong>February 5</strong></div><div><cite>Invariant manifolds of binomial-like nonautonomous master equations</cite><small>Earnshaw and Keener, 2010.</small><div class="club-credits"><span><b>Presenter</b> Ethan</span> <span><b>Snacks</b> Samantha</span></div></div></li>
 <li><div class="club-date"><strong>February 8</strong></div><div><small>Not recorded</small></div></li>
@@ -471,7 +472,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2015"><summary>Fall 2015</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 14</strong></div><div><cite>Effects of network topology, transmission delays, and refractoriness on the response of coupled excitable systems to a stochastic stimulus</cite><small>Larremore et al., 2011.</small><div class="club-credits"><span><b>Presenter</b> Daniel</span> <span><b>Snacks</b> Patrick</span></div></div></li>
 <li><div class="club-date"><strong>September 16</strong></div><div><small>Not recorded</small></div></li>
 <li><div class="club-date"><strong>September 21</strong></div><div><cite>Sniffers, buzzers, toggles and blinkers: dynamics of regulatory and signaling pathways in the cell</cite><small>Tyson et al., 2003.</small><div class="club-credits"><span><b>Presenter</b> Bridget</span> <span><b>Snacks</b> Daniel</span></div></div></li>
@@ -494,7 +495,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2015"><summary>Spring 2015</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 27</strong></div><div><small>Not recorded</small></div></li>
 <li><div class="club-date"><strong>January 29</strong></div><div><small>Not recorded</small></div></li>
 <li><div class="club-date"><strong>February 3</strong></div><div><cite>Mechanical stochastic tug-of-war models cannot explain bidirectional lipid-droplet transport</cite><small>Kunwar et al., 2011.</small><div class="club-credits"><span><b>Presenter</b> Chris</span> <span><b>Snacks</b> Lifeng</span></div></div></li>
@@ -525,7 +526,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2014"><summary>Fall 2014</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 8</strong></div><div><cite>A molecular ruler mechanism for length control of extended protein structures in bacteria</cite><small>Keener, 2010.</small> <cite>An infrequent molecular ruler controls flagellar hook length in Salmonella enterica</cite><small>Erhardt et al., 2011.</small><div class="club-credits"><span><b>Presenter</b> Dr. Keener</span></div></div></li>
 <li><div class="club-date"><strong>September 10</strong></div><div><div class="club-credits"><span><b>Presenter</b> Aaron Fogelson</span></div></div></li>
 <li><div class="club-date"><strong>September 15</strong></div><div><cite>Interareal coupling reduces encoding variability in multi-area models of spatial working memory</cite><small>Kilpatrick, 2013.</small><div class="club-credits"><span><b>Presenter</b> Sam</span> <span><b>Snacks</b> Xuesong</span></div></div></li>
@@ -555,7 +556,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2014"><summary>Spring 2014</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 13</strong></div><div><cite>Constant proportion harvest policies: Dynamic implications in the Pacific halibut and Atlantic cod fisheries</cite><small>Yakuba et al., 2011</small><div class="club-credits"><span><b>Presenter</b> Becky</span> <span><b>Snacks</b> Ryan</span></div></div></li>
 <li><div class="club-date"><strong>January 23 (Thurs)</strong></div><div><div class="club-credits"><span><b>Presenter</b> Heather</span> <span><b>Snacks</b> Becky</span></div></div></li>
 <li><div class="club-date"><strong>January 27</strong></div><div><div class="club-credits"><span><b>Presenter</b> Greg</span> <span><b>Snacks</b> Heather</span></div></div></li>
@@ -574,7 +575,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2013"><summary>Fall 2013</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 3</strong></div><div>Labor Day</div></li>
 <li><div class="club-date"><strong>September 9</strong></div><div><cite>A Quasistationary Analysis of a Stochastic Chemical Reaction: Keizer&#x27;s Paradox</cite><small>Vellela and Qian, 2007</small><div class="club-credits"><span><b>Presenter</b> Jenna</span> <span><b>Snacks</b> Andy</span></div></div></li>
 <li><div class="club-date"><strong>September 16</strong></div><div><cite>Relative spike timing in stochastic oscillator networks of the Hermissenda eye</cite><small>Nesse and Clark, 2010</small><div class="club-credits"><span><b>Presenter</b> Heather</span> <span><b>Snacks</b> Jenna</span></div></div></li>
@@ -593,7 +594,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2013"><summary>Spring 2013</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 7</strong></div><div><small>Not recorded</small></div></li>
 <li><div class="club-date"><strong>January 14</strong></div><div>Organizational Meeting</div></li>
 <li><div class="club-date"><strong>January 21</strong></div><div>MLK Day</div></li>
@@ -613,7 +614,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2012"><summary>Fall 2012</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 6</strong></div><div>Organizational Meeting</div></li>
 <li><div class="club-date"><strong>September 13</strong></div><div><cite>A Biophysical Model of the Mitochondrial Respiratory System and Oxidative Phosphorylation</cite><small>Beard, 2005</small><div class="club-credits"><span><b>Presenter</b> Jie</span> <span><b>Snacks</b> Bin</span></div></div></li>
 <li><div class="club-date"><strong>September 20</strong></div><div><cite>Dynamics of Parkinsonian tremor during deep brain stimulation</cite><small>Titcombe et al., 2001</small><div class="club-credits"><span><b>Presenter</b> Vera</span> <span><b>Snacks</b> Jie</span></div></div></li>
@@ -628,7 +629,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2012"><summary>Spring 2012</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 20</strong></div><div><cite>The hidden cost of information in collective foraging</cite><small>Dechaume-Moncharmont et al., 2005.</small><div class="club-credits"><span><b>Presenter</b> Joe</span></div></div></li>
 <li><div class="club-date"><strong>January 27</strong></div><div><cite>A Mathematical Description of Regulation of the G1-S Transition of the Mammalian Cell Cycle</cite><small>Hatzimanikatis et al., 1999.</small><div class="club-credits"><span><b>Presenter</b> Anna</span></div></div></li>
 <li><div class="club-date"><strong>February 3</strong></div><div><cite>Modeling the cell division cycle: cdc2 and cyclin interactions</cite><small>Tyson, 1991.</small><div class="club-credits"><span><b>Presenter</b> Laura</span></div></div></li>
@@ -646,7 +647,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2011"><summary>Fall 2011</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 22</strong></div><div><cite>Analysis of a three-way race between tumor growth, a replication-competent virus and an immune response</cite><small>Wu et al., 2004.</small><div class="club-credits"><span><b>Presenter</b> Laura Strube</span></div></div></li>
 <li><div class="club-date"><strong>September 29</strong></div><div><cite>Trail following in ants: individual properties determine population behaviour</cite><small>Edelstein-Keshet et al., 1995.</small><div class="club-credits"><span><b>Presenter</b> Joe Eason</span></div></div></li>
 <li><div class="club-date"><strong>October 6</strong></div><div><cite>Mathematical modelling of tumour invasion and metastasis</cite><small>Anderson et al., 2000.</small><div class="club-credits"><span><b>Presenter</b> Anna Miller</span></div></div></li>
@@ -660,7 +661,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2011"><summary>Spring 2011</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 11</strong></div><div>Organizational Meeting</div></li>
 <li><div class="club-date"><strong>January 18</strong></div><div>Paper picking party</div></li>
 <li><div class="club-date"><strong>January 24</strong></div><div><cite>Life at low Reynolds number</cite><small>Purcell, 1977.</small><div class="club-credits"><span><b>Presenter</b> Kyle Gaffney</span></div></div></li>
@@ -681,7 +682,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2010"><summary>Fall 2010</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>August 31</strong></div><div>Organizational Meeting</div></li>
 <li><div class="club-date"><strong>September 7</strong></div><div><cite>Sniffers, buzzers, toggles and blinkers: dynamics of regulatory and signaling pathways in the cell</cite><small>Tyson et al., 2003.</small><div class="club-credits"><span><b>Presenter</b> Peter Kim</span></div></div></li>
 <li><div class="club-date"><strong>September 14</strong></div><div><cite>Competitive exclusion</cite><small>Armstrong and McGehee, 1980.</small><div class="club-credits"><span><b>Presenter</b> Andrew Basinski</span></div></div></li>
@@ -700,7 +701,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2010"><summary>Spring 2010</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Jan 27</strong></div><div><cite>When Zombies Attack!: Mathematical Modelling of an Outbreak of Zombie Infection</cite><small>Philip Munz, Ioan Hudea, Joe Imad, Robert J. Smith</small><div class="club-credits"><span><b>Presenter</b> Parker Childs</span></div></div></li>
 <li><div class="club-date"><strong>Feb 3</strong></div><div><small>Not recorded</small></div></li>
 <li><div class="club-date"><strong>Feb 10</strong></div><div><small>Not recorded</small></div></li>
@@ -716,7 +717,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2009"><summary>Fall 2009</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Sept 18</strong></div><div><cite>High flexibility of DNA on short length scales probed by atomic force microscopy</cite><small>Wiggins PA, van der Heijden T, Moreno-Herrero F, Spakowitz A, Phillips R, Widom J, Dekker CkjNelson PC</small><div class="club-credits"><span><b>Presenter</b> Megan Bowler</span></div></div></li>
 <li><div class="club-date"><strong>Sept 25</strong></div><div><cite>A Mathematical Theory of Visial Hallucination Patterns</cite><small>Ermentrout GB, Cowan JD</small><div class="club-credits"><span><b>Presenter</b> Alex Heitman</span></div></div></li>
 <li><div class="club-date"><strong>Oct 2</strong></div><div><cite>Game-theory Models of Interactions Between Tumour Cells</cite><small>Tomlinson IPM</small><div class="club-credits"><span><b>Presenter</b> Parker Childs</span></div></div></li>
@@ -730,7 +731,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2009"><summary>Spring 2009</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Jan. 26</strong> <span>JC I</span></div><div><cite>Identifying feedback mechanisms behind complex cell behavior</cite><small>Schmidt and Jacobsen</small><div class="club-credits"><span><b>Presenter</b> Parker Childs</span></div></div></li>
 <li><div class="club-date"><strong>Feb. 2</strong> <span>JC II</span></div><div><cite>Activation-threshold tuning in an affinity model for the T-cell repertoire</cite><small>Scherer et al.</small><div class="club-credits"><span><b>Presenter</b> James Moore</span></div></div></li>
 <li><div class="club-date"><strong>Feb. 9</strong> <span>JC I</span></div><div><cite>Earthquake cycles and neural reverberations: Collective oscillations in systems with pulse-coupled threshold elements</cite><small>Herz and Hopfield</small><div class="club-credits"><span><b>Presenter</b> Zachary Schaub</span></div></div></li>
@@ -745,7 +746,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2008"><summary>Fall 2008</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Sep. 8</strong> <span>JC I</span></div><div><cite>Simple mathematical models with very complicated dynamics</cite><small>R. May</small><div class="club-credits"><span><b>Presenter</b> Zachary Kilpatrick</span></div></div></li>
 <li><div class="club-date"><strong>Sep. 15</strong> <span>JC I</span></div><div><cite>Life at low Reynolds number</cite><small>E.M. Purcell</small><div class="club-credits"><span><b>Presenter</b> Parker Childs</span></div></div></li>
 <li><div class="club-date"><strong>Sep. 22</strong> <span>JC II</span></div><div><cite>A reduced mathematical model of the acute inflammatory response: I. Derivation of model and analysis of anti-inflammation</cite><small>A. Reynolds et al.</small><div class="club-credits"><span><b>Presenter</b> James Moore</span></div></div></li>
@@ -761,7 +762,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2008"><summary>Spring 2008</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Jan. 25</strong> <span>JC II</span></div><div><cite>A model for the role of integrins in flow induced mechanotransduction in osteocytes</cite><small>Y. Wang et al.</small><div class="club-credits"><span><b>Presenter</b> Jay Newby</span></div></div></li>
 <li><div class="club-date"><strong>Feb. 1</strong> <span>JC II</span></div><div><cite>The small world of human language</cite><small>R. Ferrer i Cancho and R. Solé</small><div class="club-credits"><span><b>Presenter</b> Darci Taylor</span></div></div></li>
 <li><div class="club-date"><strong>Feb. 8</strong> <span>JC I</span></div><div><cite>A dynamical theory of tumor growth, treatment response, and postvascular dormancy</cite><small>P. Hahnfeldt et al.</small><div class="club-credits"><span><b>Presenter</b> Victor Camacho</span></div></div></li>
@@ -775,7 +776,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2007"><summary>Fall 2007</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Aug. 27</strong> <span>JC I</span></div><div><cite>Population biology of infectious diseases: Part I</cite><small>R.M. Anderson and R.M. May</small><div class="club-credits"><span><b>Presenter</b> Courtney Davis</span></div></div></li>
 <li><div class="club-date"><strong>Sep. 10</strong> <span>JC II</span></div><div><cite>A re-examination of molecular bond breaking under dynamic forcing</cite><small>A. Fogelson, N. Hancock, J.P. Keener, R. Litvinov and J. Weisel</small><div class="club-credits"><span><b>Presenter</b> Jay Newby</span></div></div></li>
 <li><div class="club-date"><strong>Sep. 17</strong> <span>JC I</span></div><div>M. Lipsitch Measuring and interpreting associations between antibiotic use and penicillin resistance in Streptococcus pneumoniae,&quot;<div class="club-credits"><span><b>Presenter</b> Ross Magi</span></div></div></li>
@@ -790,7 +791,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2007"><summary>Spring 2007</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>Jan. 10</strong></div><div>Journal Club I + II Grading Meetings</div></li>
 <li><div class="club-date"><strong>Jan. 16</strong> <span>JC II</span></div><div><cite>Inhibitory control by an integral feedback signal prefrontal cortex: A model of discrimination between stimuli,</cite><small>Miller, Paul, and Wang, Xiao-Jing · PNAS,(2006) vol. 103, pp. 201-206</small><div class="club-credits"><span><b>Presenter</b> Zack Kilpatrick</span></div></div></li>
 <li><div class="club-date"><strong>Jan. 23</strong> <span>JC I</span></div><div>Pinsky, Rinzel &quot;Intrinsic and Network Rhythmogenesis in a Reduced Traub Model for CA3 Neurons,&quot; Journal of Computational Neuroscience (1994) vol. 1, 39-60 Darci&#x27;s Note: &quot;I would like people to read pages 39, 40, 41, 42, 43- up to the part about synaptic interactions, which won&#x27;t be relevant for the single cell stuff, then pick back up on the results portion of 45, 46, 47, and 48 - up to the part about response to steady somatic current injection. I will be discussing figure 1A and figure 3.&quot;<div class="club-credits"><span><b>Presenter</b> Darci Taylor</span></div></div></li>
@@ -806,7 +807,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2006"><summary>Fall 2006</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>August 30</strong></div><div>Journal Club I + II Organizational Meeting</div></li>
 <li><div class="club-date"><strong>Sept. 13</strong> <span>JC I</span></div><div><cite>Analysis of Neural Excitability and Oscillations</cite><small>J. Rinzel and B. Ermentrout · Methods in Neural Modeling, 2nd edition, (1989) Chapter 7, editors Koch and Segev</small><div class="club-credits"><span><b>Presenter</b> Will Nesse</span></div></div></li>
 <li><div class="club-date"><strong>Sept. 20</strong> <span>JC II</span></div><div><cite>Stripe Formation in Juvenile Pomacanthus Explained by a Generalized Turing Mechanism with Chemotaxis</cite><small>K. J. Painter, P. K. Maini, and H. G. Othmer · PNAS,(1999) vol. 96, issue 10, 5549-5554, Developmental Biology</small><div class="club-credits"><span><b>Presenter</b> Zack Kilpatrick</span></div></div></li>
@@ -823,7 +824,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2006"><summary>Spring 2006</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 11</strong> <span>JC I</span></div><div><cite>Waves in Excitable Media</cite><small>Keener, J. P. · SIAM Journal on Applied Mathematics,(December 1980),pp. 528-548.</small><div class="club-credits"><span><b>Presenter</b> Zachary Kilpatrick</span></div></div></li>
 <li><div class="club-date"><strong>January 18</strong> <span>JC II</span></div><div><cite>Sources, Sinks, and Population Regulation</cite><small>Pulliman, Ronald H. · The American Naturalist (November, 1988), pp. 652-661.</small><div class="club-credits"><span><b>Presenter</b> Molly Kelton</span></div></div></li>
 <li><div class="club-date"><strong>January 25</strong> <span>JC I</span></div><div><cite>Population biology of infectious diseases: Part I</cite><small>Anderson, R. M. and May, R. M. · Nature (1979) vol. 280, pp. 361-367</small><div class="club-credits"><span><b>Presenter</b> Noelle Conforti</span></div></div></li>
@@ -839,7 +840,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2005"><summary>Fall 2005</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>August 31</strong> <span>JC I</span></div><div><cite>Responding to Directional Cues: A Tale of Two Cells</cite><small>Paliwal, Ma, Krishnan, Levchenko, and Iglesias · IEEE Control Systems Magazine,(August 2004),pp. 77-90.</small><div class="club-credits"><span><b>Presenter</b> Karin Leiderman</span></div></div></li>
 <li><div class="club-date"><strong>September 7</strong> <span>JC II</span></div><div>Shouval, Bear, and Cooper &quot;A unified model of NMDA receptor-dependent bidirectional synaptic plasticity&quot; PNAS,(August 6, 2002), vol 99, no. 16, pp. 10831-10836. Shouval, Castellani, Blais, Yeung and Cooper &quot;Converging evidence for a simplified biophysical model of synaptic plasticity&quot; Biol. Cybern.,(2002), vol 87, pp. 383-391.<div class="club-credits"><span><b>Presenter</b> Berton Earnshaw</span></div></div></li>
 <li><div class="club-date"><strong>September 14</strong> <span>JC I</span></div><div><cite>A Quantitative Description of Membrane Current and its Application to Conduction and Excitation in Nerve</cite><small>Hodgkin and Huxley · Journal of Physiology, vol 117, pp. 500-544.</small><div class="club-credits"><span><b>Presenter</b> Zachary Kilpatrick</span></div></div></li>
@@ -857,7 +858,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2005"><summary>Spring 2005</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 20</strong> <span>JC I</span></div><div><cite>Bifurcations and Dynamic Complexity in Simple Ecological Models</cite><small>Robert May and George Oster · The American Naturalist, Vol. 110 (974), (1976), pp. 573-599.</small><div class="club-credits"><span><b>Presenter</b> Molly Kelton</span></div></div></li>
 <li><div class="club-date"><strong>January 26</strong> <span>JC II</span></div><div><cite>Measuring and Interpreting Associations between Antibiotic Use and Penicillin Resistance in Streptococcus pneumoniae</cite><small>Marc Lipsitch · CID, Vol. 32 (1 April 2001), pp. 1044-1054. ( CID)</small><div class="club-credits"><span><b>Presenter</b> Amber Smith</span></div></div></li>
 <li><div class="club-date"><strong>February 3</strong> <span>JC I</span></div><div><cite>Predator-Prey Equations Simulating an Immune Response</cite><small>George Bell · Mathematical Biosciences, Vol. 16 (1973), pp. 291-314.</small><div class="club-credits"><span><b>Presenter</b> Giao Huynh</span></div></div></li>
@@ -872,7 +873,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2004"><summary>Fall 2004</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 2</strong> <span>JC I</span></div><div><cite>The heartbeat considered as a relaxation oscillation, and an electrical model of the heart</cite><small>Balth. van der Pol and J. van der Mark · Phil. Mag. Suppl., Vol. 6, pp. 763-775</small><div class="club-credits"><span><b>Presenter</b> Nessy Tania</span></div></div></li>
 <li><div class="club-date"><strong>September 9</strong> <span>JC II</span></div><div><cite>Vaccination Against Colonizing Bacteria with Multiple Serotypes</cite><small>Marc Lipsitch · Proceedings of the National Academy of Science, USA, Vol. 94, (June, 1997), pp. 6571-6576. ( Pubmed)</small><div class="club-credits"><span><b>Presenter</b> Amber Smith</span></div></div></li>
 <li><div class="club-date"><strong>September 16</strong> <span>JC I</span></div><div><cite>Life at low Reynolds number</cite><small>E. M. Purcell · American Journal of Physics, Vol. 45, No. 1. (1977), pp. 3-11. (with Paul Fife&#x27;s notes from Lighthill on swimming microorganisms.)</small><div class="club-credits"><span><b>Presenter</b> Geoffrey Hunter</span></div></div></li>
@@ -889,7 +890,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2004"><summary>Spring 2004</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 28</strong> <span>JC I</span></div><div><cite>Qualitative analysis of insect outbreak systems: The spruce budworm and forest</cite><small>D. Ludwig, D. D. Jones, C. S. Holling · Journal of Animal Ecology, Vol. 47, No. 1. (Feb., 1978), pp. 315-332.</small><div class="club-credits"><span><b>Presenter</b> Amber Smith</span></div></div></li>
 <li><div class="club-date"><strong>February 4</strong> <span>JC II</span></div><div><cite>Imperfect vaccines and the evolution of pathogen virulence</cite><small>Sylvain Gandon, Margaret J. MacKinnon, Sean Nee &amp; Andrew F. Read · Nature, Vol. 414 (13 December 2001), pp. 751-756. ( Nature Online)</small><div class="club-credits"><span><b>Presenter</b> Bill Koppelman</span></div></div></li>
 <li><div class="club-date"><strong>February 11</strong> <span>JC I</span></div><div><cite>The chemical basis of morphogenesis</cite><small>A. M. Turing, F.R.S. · Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences, Vol. 237, No. 641 (14 August 1952), pp. 37-72.</small><div class="club-credits"><span><b>Presenter</b> Ben Sukow</span></div></div></li>
@@ -906,7 +907,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2003"><summary>Fall 2003</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 3</strong> <span>JC II</span></div><div><cite>Measuring biosphere-atmosphere exchanges of biologically related gases with micrometeorological methods</cite><small>Dennis D. Baldocchi, Bruce B. Hicks and Tilden P. Meyers · Ecology, Vol. 69, No. 5. (October 1988), pp. 1331-1340.</small><div class="club-credits"><span><b>Presenter</b> John Zobitz</span></div></div></li>
 <li><div class="club-date"><strong>September 10</strong> <span>JC I</span></div><div><cite>Population biology of infectious diseases: Part I</cite><small>Roy M. Anderson and Robert M. May · Nature, Vol. 280, No. 2 (August 1979), pp. 361-367.</small><div class="club-credits"><span><b>Presenter</b> Amber Smith</span></div></div></li>
 <li><div class="club-date"><strong>September 17</strong> <span>JC II</span></div><div><cite>Spatial evolutionary game theory: Hawks and Doves revisited</cite><small>Timothy Killingback and Michael Doebeli · Proceedings of the Royal Society of London. Series B, Biological Sciences, Vol. 263, No. 1374 (1996), pp. 1135-1144.</small><div class="club-credits"><span><b>Presenter</b> Aaron McDonald</span></div></div></li>
@@ -923,7 +924,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2003"><summary>Spring 2003</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 22</strong> <span>JC I</span></div><div><cite>Impulses and physiological states in theoretical models of nerve membrane</cite><small>R. Fitzhugh. (1961). Biophysical Journal. Volume 1. pp.445-466.</small><div class="club-credits"><span><b>Presenter</b> Will Nesse</span></div></div></li>
 <li><div class="club-date"><strong>February 5</strong> <span>JC I</span></div><div>Casas J. and Djemai, I. Canopy architecture and multitrophic interactions. Chapter 8, in Multitrophic Level Interactions. Tscharntke, T. and Hawkins, B.A. eds. Cambridge Press. 2002.<div class="club-credits"><span><b>Presenter</b> Bill Koppelman</span></div></div></li>
 <li><div class="club-date"><strong>February 19</strong> <span>JC I</span></div><div><cite>Membrane binding-site denxity can modulate activation thresholds in enzyme systems</cite><small>Fogelson, A.L. and Kuharsky, A.L.(1998). J. Theor. Biol.. Vol. 193, 1-18.</small><div class="club-credits"><span><b>Presenter</b> John Zobitz</span></div></div></li>
@@ -938,7 +939,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2002"><summary>Fall 2002</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 5</strong> <span>JC I</span></div><div>D. Ludwig, D. D. Jones, C. S. Holling, Qualitative Analysis of Insect Outbreak Systems: The Spruce Budworm and Forest, Journal of Animal Ecology, Vol. 47, No. 1. (Feb., 1978), pp. 315-332.<div class="club-credits"><span><b>Presenter</b> Colby Tanner</span></div></div></li>
 <li><div class="club-date"><strong>September 19</strong> <span>JC I</span></div><div>Robert M. May, George F. Oster. Bifurcations and dynamic complexity in simple ecological models. American Naturalist. Volume 110 Issue 974. pp. 573-599. (1976)<div class="club-credits"><span><b>Presenter</b> John Zobitz</span></div></div></li>
 <li><div class="club-date"><strong>October 1st, 2:00 pm</strong> <span>JC I</span></div><div>Eric L. Charnov. Optimal Foraging, the Marginal Value Theorem. Theoretical Population Biology. Volume 9, pp.129-136. (1974) Hassell, M. and May, R.M. Stability in insect host-parasitoid models. Journal of Animal Ecology. Volume 42, pp. 693-726. (1973)<div class="club-credits"><span><b>Presenter</b> Will Nesse</span></div></div></li>
@@ -955,7 +956,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="spring2002"><summary>Spring 2002</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>January 16</strong></div><div>G. E. Briggs and J. B. S. Haldane (1925), A note on the kinetics of enzyme action, Biochem. J., 19, 339-339.</div></li>
 <li><div class="club-date"><strong>January 24</strong></div><div>E. M. Purcell (1977), Life at low Reynolds number, American Journal of Physics, Vol. 45, No. 1 (January), pp. 3-11. PLUS -- Paul Fife&#x27;s notes from Lighthill on swimming microorganisms.</div></li>
 <li><div class="club-date"><strong>February 28</strong></div><div>van der Pol and J. van der Mark (1928), The Heartbeat considered as a Relaxation oscillation, and an Electrical Model of the Heart, Phil. Mag. Suppl. #6 pp 763--775.</div></li>
@@ -967,7 +968,7 @@ links.closest('nav').addEventListener('keydown', event => {
 </ul>
 </details>
 <details id="fall2001"><summary>Fall 2001</summary>
-<ul>
+<ul role="list">
 <li><div class="club-date"><strong>September 13</strong></div><div>D. Ludwig, D. D. Jones, C. S. Holling, Qualitative Analysis of Insect Outbreak Systems: The Spruce Budworm and Forest, Journal of Animal Ecology, Vol. 47, No. 1. (Feb., 1978), pp. 315-332.</div></li>
 <li><div class="club-date"><strong>September 27</strong></div><div>Robert M. May, George F. Oster, Bifurcations and Dynamic Complexity in Simple Ecological Models, American Naturalist, Vol. 110, No. 974. (Jul. - Aug., 1976), pp. 573-599.</div></li>
 <li><div class="club-date"><strong>October 11</strong></div><div>P. H. Leslie, On the Use of Matrices in Certain Population Mathematics, Biometrika, Vol. 33, No. 3. (Nov., 1945), pp. 183-212.</div></li>

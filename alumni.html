@@ -132,6 +132,7 @@ for (const button of document.querySelectorAll('.mast button')) {
 <a href="courses.html">Courses &amp; Research Opportunities</a>
 <a class="subitem" href="courses.html#sri">Undergraduate research</a>
 <a href="seminar.html">Math Biology Seminar</a>
+<a href="archive.html" class="subitem">Seminar archive</a>
 <a href="journal.html">Journal Club</a>
 <a href="index.html#group-meetings">Group meetings</a>
 <a href="biophysics.html" class="subitem">Biophysics &amp; Stochastics</a>
@@ -1434,6 +1435,15 @@ function selectCollection() {
     else link.removeAttribute('aria-current')
   }
 }
+
+// Skipping the header must preserve the current collection and its URL.
+document.querySelector('.skip').addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+  event.preventDefault()
+  const main = document.getElementById('main')
+  main.focus({preventScroll: true})
+  main.scrollIntoView()
+})
 
 // Switch in place. Keep native fragment links for sharing and modified clicks.
 for (const link of collectionLinks) {

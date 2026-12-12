@@ -43,7 +43,9 @@ summary:after {content:"";float:right;width:7px;height:7px;border:solid currentC
 details[open]>summary:after {transform:rotate(225deg);margin-top:6px}
 #drawer nav details a {padding-left:14px}
 #drawer nav a:hover,#drawer summary:hover {background:var(--red)}
-#find input {display:block;padding:.6rem;width:100%;font:inherit}
+#find form:first-child {float:none;text-align:right;margin-bottom:.8rem}
+#find label {display:block}
+#find input {display:block;padding:.6rem;width:100%;font:inherit;margin:.75rem 0}
 #find button {background:var(--red)}
 .crumbs {flex-wrap:wrap;padding:6px 18px;font-size:.875rem;background:#f7f9fa;gap:.25rem .7rem}
 .crumbs a:after {content:"›" / "";margin-left:.7rem;color:#333}
@@ -115,7 +117,8 @@ figcaption {margin-top:.35rem}
 .topic .projects {font-weight:400;margin:0}
 .topic .projects summary {width:fit-content;border:none;padding-block:.3rem;letter-spacing:0;font:600 1.0625rem/1.5 myriad-pro,Arial,sans-serif}
 .topic .projects h3 {font-size:1.12rem}
-@media(max-width:850px){
+main:has(.topic) {container-type:inline-size}
+@container (max-width:42rem){
  .topic {grid-template-columns:3rem 1fr;grid-template-areas:"icon title" "copy copy" "faculty faculty" "action action";gap:1rem;align-items:center;padding:1.4rem 0}
  .topic-faculty {padding:0;border:0}
  .faculty-list {display:flex;flex-wrap:wrap;gap:.8rem 1.4rem}
@@ -184,7 +187,7 @@ li+li {margin-top:.4rem}
  h1 {font-size:1.9rem}
  h2 {font-size:1.55rem}
 }
-@media(max-width:400px){.unit a+a {display:none}}
+
 
 .sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
@@ -266,7 +269,7 @@ li+li {margin-top:.4rem}
 .initials {
  display:grid;place-items:center;flex:none;width:76px;height:76px;border-radius:50%;
  background:#edf1f3 url(ridge.svg) center bottom/100% auto no-repeat;
- color:#43535f;font:600 1.35rem/1 myriad-pro,Arial,sans-serif;padding-bottom:.5rem
+ color:#384854;font:600 1.35rem/1 myriad-pro,Arial,sans-serif;padding-bottom:.5rem
 }
 .alum:not(:has(dl)) {align-items:center}
 @media(max-width:600px){
