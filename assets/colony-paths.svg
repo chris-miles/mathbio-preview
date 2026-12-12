@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 192" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <radialGradient id="cyto"><stop stop-color="#fff"/><stop offset=".85" stop-color="#fff2ec"/><stop offset="1" stop-color="#f7cec4"/></radialGradient>
+  <linearGradient id="wash" x2="1" y2=".25"><stop stop-color="#fbe4db"/><stop offset="1" stop-color="#f5f1ea"/></linearGradient>
+  <g id="cell">
+    <path d="M-29-22C-12-43 13-40 31-21S32 24 13 34S-31 33-36 10Q-41-9-29-22Z" fill="url(#cyto)" stroke="#bb2632" stroke-width="1.8"/>
+    <ellipse cx="-6" cy="-3" rx="14" ry="12" fill="#c52837"/><circle cx="-10" cy="-6" r="4" fill="#921c28"/>
+    <path d="M16-13Q27-2 13 11M12-10Q21-1 10 7M-20 12Q-13 23 1 18" stroke="#da7763" stroke-width="2"/>
+    <path d="M-26-10h.1M-11-24h.1M1-19h.1M15-22h.1M-28 5h.1M-8 26h.1M6 21h.1M21 14h.1M29-3h.1" stroke="#a5534d" stroke-width="3"/>
+  </g>
+  <g id="fork">
+    <path d="M0 0Q8-4 12-15T30-29M0 0Q11 3 19 12T36 20" stroke-width="2.4"/>
+    <path d="M12-15Q21-18 29-14L39-15M19 12Q26 9 31 1L39-2M22-26L24-37M28 18L33 28" stroke-width="1.55"/>
+    <path d="M24-37L22-42M30-29L35-34M29-14L35-9M31 1L32-6M33 28L38 32M36 20L42 17"/>
+  </g>
+  <g id="branch">
+    <path d="M0 0Q17-7 34 0" stroke-width="4"/>
+    <use href="#fork" x="34"/>
+  </g>
+  <path id="vector" d="M-7 0H7M2-3.5 7 0 2 3.5" stroke="#876b61" stroke-width="1.7"/>
+  <g id="row">
+    <use href="#vector" opacity="0.25" transform="translate(16) rotate(-28)"/>
+    <use href="#vector" opacity="0.6" transform="translate(40) rotate(-18)"/>
+    <use href="#vector" opacity="0.85" transform="translate(64) rotate(-3)"/>
+    <use href="#vector" transform="translate(88) rotate(14)"/>
+    <use href="#vector" transform="translate(112) rotate(26)"/>
+    <use href="#vector" transform="translate(136) rotate(31)"/>
+    <use href="#vector" transform="translate(160) rotate(30)"/>
+    <use href="#vector" opacity="0.75" transform="translate(184) rotate(22)"/>
+    <use href="#vector" opacity="0.45" transform="translate(208) rotate(7)"/>
+    <use href="#vector" opacity="0.35" transform="translate(232) rotate(-10)"/>
+    <use href="#vector" opacity="0.55" transform="translate(256) rotate(-24)"/>
+    <use href="#vector" opacity="0.8" transform="translate(280) rotate(-31)"/>
+    <g opacity=".54">
+    <use href="#vector" transform="translate(304) rotate(-31)"/>
+    <use href="#vector" transform="translate(328) rotate(-24)"/>
+    <use href="#vector" transform="translate(352) rotate(-10)"/>
+    <use href="#vector" transform="translate(376) rotate(7)"/>
+    <use href="#vector" transform="translate(400) rotate(22)"/>
+    <use href="#vector" opacity="0.85" transform="translate(424) rotate(30)"/>
+    <use href="#vector" opacity="0.55" transform="translate(448) rotate(31)"/>
+    <use href="#vector" opacity="0.2" transform="translate(472) rotate(26)"/>
+    </g>
+  </g>
+<g id="ant" fill="currentColor">
+ <g fill="none" stroke="currentColor" stroke-width="1.5">
+ <path d="M-4 0L-8-6-14-8M0 0L-1-8 1-11M4 0L7-6 12-6M-4 0L-8 6-14 8M0 0L-1 8 1 11M4 0L7 6 12 6M11-2L15-4 17-8M11 2L15 4 17 8"/>
+ </g><ellipse cx="-9" rx="6.5" ry="4.8"/><ellipse rx="4.9" ry="3.1"/><circle cx="8" r="4.3"/>
+</g>
+<marker id="arrow" viewBox="0 0 12 12" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 1L12 6 0 11 2 6Z" fill="#a8061e"/></marker></defs>
+<path d="M5 64C83-21 137 101 218 101S353-20 475 93C355 32 306 153 218 153S65 22 5 64" fill="url(#wash)"/>
+<g opacity=".29">
+  <use href="#row" y="23" opacity=".42"/>
+  <use href="#row" y="47" opacity=".76"/>
+  <use href="#row" y="71"/>
+  <use href="#row" y="95"/>
+  <use href="#row" y="119"/>
+  <use href="#row" y="143" opacity=".76"/>
+  <use href="#row" y="167" opacity=".42"/>
+</g>
+<g stroke="#945658" stroke-width="2.2">
+  <path d="M98 53L159 82 198 34 256 53 286 99 246 151 181 142 159 82M181 142L111 122"/>
+  <path d="M198 34L219 94 181 142M159 82L256 53M246 151L219 94"/>
+</g>
+<g stroke="#ae0c23" stroke-width="4">
+  <path d="M159 82L219 94 256 53M219 94L286 99M181 142L246 151"/>
+</g>
+<g transform="translate(2 6) scale(0.93)"><use href="#cell" transform="translate(37 65) scale(.68) rotate(50)"/>
+<use href="#cell" transform="translate(100 49) scale(.78) rotate(-40)"/>
+<use href="#cell" transform="translate(116 124) scale(.65) rotate(140)"/>
+<use href="#cell" transform="translate(56 123) scale(.96) rotate(10)"/>
+</g>
+
+<path d="M256 53C294 53 305 32 342 32C408 32 392 133 456 133" stroke="#a8061e" stroke-width="2.5" /><path d="M246 151C332 151 312 63 385 63Q431 63 458 91" stroke="#463936" stroke-width="2" /><path d="M342 32Q307 53 302 130M342 32Q411 10 458 91M302 130Q357 169 411 101" stroke="#aa1928" stroke-width="2" stroke-dasharray="1 5"/><g fill="#ae1024" stroke="white" stroke-width="1.5"><circle cx="342" cy="32" r="6"/><circle cx="302" cy="130" r="5.5"/><circle cx="411" cy="101" r="6"/><circle cx="458" cy="91" r="5.5"/></g><use href="#ant" color="#372e2b" transform="translate(312 81) rotate(-63) scale(1.01)"/><use href="#ant" color="#a8061e" transform="translate(363 67) rotate(-22) scale(0.9)"/><use href="#ant" color="#372e2b" transform="translate(443 57) rotate(49) scale(1.06)"/><use href="#ant" color="#372e2b" transform="translate(361 142) rotate(-13) scale(0.92)"/>
+<g fill="#ad0922" stroke="#fff" stroke-width="2.3">
+  <circle cx="159" cy="82" r="11.5"/>
+  <circle cx="198" cy="34" r="8" fill="#483b39"/>
+  <circle cx="256" cy="53" r="12"/>
+  <circle cx="286" cy="99" r="10.5"/>
+  <circle cx="246" cy="151" r="9.5"/>
+  <circle cx="181" cy="142" r="8.5" fill="#483b39"/>
+  <circle cx="219" cy="94" r="16"/>
+</g>
+<circle cx="219" cy="94" r="5" fill="#fff4ef"/>
+
+</svg>
