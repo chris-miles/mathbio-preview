@@ -1,10 +1,10 @@
 /* Footer styles from templates.utah.edu/_main-v3-1/css/main.min.css */
 .uu-footer{position:relative;z-index:1}
 .uu-footer hr{margin:5px auto 15px 0;height:3px;width:100%;max-width:50px;background:#be0000;border:none}
-.uu-footer .footer-heading{color:#fff;font-family:"Industry",sans-serif;font-size:13px;font-weight:700;line-height:1.5;margin-top:30px;margin-bottom:0px;text-transform:uppercase}
-.uu-footer .department-name h2{font-family:"Industry",sans-serif;font-size:14px;font-weight:700;color:#d5d5d5;margin-bottom:5px;text-transform:uppercase}
+.uu-footer .footer-heading{color:#fff;font-family:"Industry",sans-serif;font-size:0.8125rem;font-weight:700;line-height:1.5;margin-top:30px;margin-bottom:0px;text-transform:uppercase}
+.uu-footer .department-name h2{font-family:"Industry",sans-serif;font-size:0.875rem;font-weight:700;color:#d5d5d5;margin-bottom:5px;text-transform:uppercase}
 .uu-footer .department-name h2 p{margin:0}
-.uu-footer .department-address{font-size:13px;line-height:16px;color:#d5d5d5;margin:0;text-transform:uppercase}
+.uu-footer .department-address{font-size:0.8125rem;line-height:1.25;color:#d5d5d5;margin:0;text-transform:uppercase}
 .uu-footer .department-address p{margin:0}
 .uu-footer .uu-block-logo{color:#fff;display:block;margin-bottom:20px;margin-inline:auto;width:75px}
 .uu-footer .uu-block-logo[src*="uu-logo-vertical.svg"]{margin-bottom:.5rem;width:85px}
@@ -14,7 +14,7 @@
 .uu-footer__top{background-color:#000;color:#fff;padding:15px}
 .uu-footer__top ul{list-style-type:none;margin:0px;padding:0px}
 .uu-footer__top li{line-height:1;margin-bottom:12px}
-.uu-footer__top a{display:inline-block;font-size:12px;font-family:"myriad-pro",sans-serif;color:#d5d5d5;text-decoration:none;text-transform:uppercase;font-weight:700;transition:all .3s}
+.uu-footer__top a{display:inline-block;font-size:0.75rem;font-family:"myriad-pro",sans-serif;color:#d5d5d5;text-decoration:none;text-transform:uppercase;font-weight:700;transition:all .3s}
 .uu-footer__top a:hover{color:#fff;text-decoration:underline}
 .uu-footer__top a:focus{color:#fff}
 .uu-footer__top-container{padding:40px 20px}
@@ -25,7 +25,7 @@ div.uu-footer__top-col1{flex-basis:20%;order:1}
 div.uu-footer__top-col4,div.uu-footer__top-col5{flex-basis:20%;text-align:right;order:2}
 div.uu-footer__top-col4 hr,div.uu-footer__top-col5 hr{margin-left:auto;margin-right:0}
 .uu-footer__bottom{background-color:#282828}
-.uu-footer__bottom .legal{font-size:13px;text-transform:uppercase;color:#9d9595}
+.uu-footer__bottom .legal{font-size:0.8125rem;text-transform:uppercase;color:#9d9595}
 .uu-footer__bottom .legal p{margin-bottom:.5em}
 .uu-footer__bottom .legal ul{list-style-type:none;margin:0px;padding:0px}
 .uu-footer__bottom .legal li{position:relative;display:inline-block;margin-left:5px;margin-bottom:10px;padding-left:5px}
@@ -43,7 +43,7 @@ div.uu-footer__top-col4 hr,div.uu-footer__top-col5 hr{margin-left:auto;margin-ri
 .uu-footer__bottom .uu-footer__bottom-col3{text-align:right}
 .uu-footer__bottom .uu-social-list{list-style-type:none;margin:0px;padding:0px}
 .uu-footer__bottom .uu-social-list li{display:inline-block;margin:0px 10px}
-.uu-footer__bottom .uu-social-list a{color:#fff;font-size:18px;transition:all .3s ease-in-out}
+.uu-footer__bottom .uu-social-list a{color:#fff;font-size:1.125rem;transition:all .3s ease-in-out}
 .uu-footer__bottom .uu-social-list a:hover span,.uu-footer__bottom .uu-social-list a:focus span{transform:scale(1.5)}
 @media(max-width: 1024px){
 .uu-footer__top-container,.uu-footer__bottom-container{flex-direction:column;align-items:center}

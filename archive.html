@@ -30,7 +30,7 @@
 <dialog id="drawer" aria-labelledby="department">
 <form method="dialog"><button autofocus aria-label="Close menu">×</button></form>
 <a href="https://www.utah.edu/"><img width="200" src="assets/utah.svg" alt="University of Utah"></a>
-<h2 id="department">Main Menu</h2>
+<h2 id="department">Department menu</h2>
 <nav aria-label="Department of Mathematics">
 
 <a href="https://www.math.utah.edu/">Home</a>
@@ -115,29 +115,23 @@ for (const button of document.querySelectorAll('.mast button')) {
   }
 }
 </script>
+</header>
 <nav class="crumbs" aria-label="Breadcrumb">
 <a href="https://www.math.utah.edu/">Home</a>
 <a href="https://www.math.utah.edu/research/index.php">Research</a>
 <a href="https://www.math.utah.edu/research/research_groups.php">Research Groups</a>
-<a href="index.html">Mathematical Biology</a><a href="seminar.html">Math Biology Seminar</a><span>Seminar archive</span>
+<a href="index.html">Mathematical Biology</a><a href="seminar.html">Math Biology Seminar</a><span aria-current="page">Seminar archive</span>
 </nav>
-</header>
 <div class="shell">
 <nav class="local" aria-label="Mathematical Biology">
 <button id="section-toggle" hidden aria-controls="section-links" aria-expanded="false">Math Bio menu</button>
-<div id="section-links"><a href="index.html">Math Bio home</a>
-<a href="people.html">People</a>
-<a href="alumni.html" class="subitem">Alumni</a>
-<a href="research.html">Research areas</a>
-<a href="courses.html">Courses &amp; Research Opportunities</a>
-<a class="subitem" href="courses.html#sri">Undergraduate research</a>
-<a href="seminar.html" class="parent">Math Biology Seminar</a>
-<a href="archive.html" class="subitem" aria-current="page">Seminar archive</a>
-<a href="journal.html">Journal Club</a>
-<a href="index.html#group-meetings">Group meetings</a>
-<a href="biophysics.html" class="subitem">Biophysics &amp; Stochastics</a>
-<a href="neuroscience.html" class="subitem">Computational Neuroscience</a>
-<a class="subitem" href="https://adler.biology.utah.edu/sLaMr.html">sLaM.r <span aria-hidden="true">↗</span><span class="sr"> (Adler Lab)</span></a></div>
+<ul id="section-links" role="list"><li><a href="index.html">Math Bio home</a></li>
+<li><a href="people.html">People</a><ul role="list"><li><a href="alumni.html" class="subitem">Alumni</a></li></ul></li>
+<li><a href="research.html">Research areas</a></li>
+<li><a href="courses.html">Courses &amp; Research Opportunities</a><ul role="list"><li><a class="subitem" href="courses.html#sri">Undergraduate research</a></li></ul></li>
+<li><a href="seminar.html" class="parent">Math Biology Seminar</a><ul role="list"><li><a href="archive.html" class="subitem" aria-current="page">Seminar archive</a></li></ul></li>
+<li><a href="journal.html">Journal Club</a></li>
+<li><a href="index.html#group-meetings">Group meetings</a><ul role="list"><li><a href="biophysics.html" class="subitem">Biophysics &amp; Stochastics</a></li><li><a href="neuroscience.html" class="subitem">Computational Neuroscience</a></li><li><a class="subitem" href="https://adler.biology.utah.edu/sLaMr.html">sLaM.r <span aria-hidden="true">↗</span><span class="sr"> (Adler Lab)</span></a></li></ul></li></ul>
 <script>
 const toggle = document.getElementById('section-toggle')
 const links = document.getElementById('section-links')
@@ -162,7 +156,12 @@ toggle.onclick = () => setSectionMenu(links.hidden)
 links.addEventListener('click', event => {
   const link = event.target.closest('a')
   if (!narrow.matches || !link?.hash || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
-  if (link.pathname === location.pathname) setSectionMenu(false)
+  if (link.pathname !== location.pathname || link.origin !== location.origin) return
+  const target = document.getElementById(link.hash.slice(1))
+  if (!target) return
+  setSectionMenu(false)
+  target.tabIndex = -1
+  target.focus({preventScroll: true})
 })
 links.closest('nav').addEventListener('keydown', event => {
   if (event.key === 'Escape' && narrow.matches && !links.hidden) {
@@ -2676,7 +2675,7 @@ links.closest('nav').addEventListener('keydown', event => {
       <div class="uu-footer__top-col2">
          <h2 class="footer-heading">Stay in Touch</h2>
          <hr>
-         <ul>
+         <ul role="list">
             <li><a href="https://map.utah.edu/?buildingnumber=2bBOq8Z">Find Us</a></li>
             <li><a href="https://www.math.utah.edu/about/contactus/">Contact Us</a></li>
             <li><a href="mailto:webmaster@math.utah.edu">Webmaster</a></li>
@@ -2685,7 +2684,7 @@ links.closest('nav').addEventListener('keydown', event => {
       <div class="uu-footer__top-col5">
          <h2 class="footer-heading">Quick Links</h2>
          <hr>
-         <ul>
+         <ul role="list">
             <li><a href="https://www.utah.edu/a-z/">Campus A to Z Index</a></li>
             <li><a href="https://people.utah.edu/">Campus Directory</a></li>
             <li><a href="https://www.map.utah.edu">Campus Map</a></li>
@@ -2702,7 +2701,7 @@ links.closest('nav').addEventListener('keydown', event => {
       <div class="uu-footer__bottom-col2">
          <div class="legal">
             <p>© 2026 The University of Utah</p>
-            <ul>
+            <ul role="list">
                <li><a href="https://www.utah.edu/nondiscrimination/">Nondiscrimination &amp; Accessibility</a></li>
                <li><a href="https://www.utah.edu/disclaimer/">Disclaimer</a></li>
                <li><a href="https://privacyportal.utah.edu/privacy-portal/privacy-policies/privacy-statement/">Privacy</a></li>
@@ -2713,7 +2712,7 @@ links.closest('nav').addEventListener('keydown', event => {
          </div>
       </div>
       <div class="uu-footer__bottom-col3">
-         <ul class="uu-social-list">
+         <ul class="uu-social-list" role="list">
             <li><a href="https://x.com/uutah"><img src="assets/social/x-twitter.svg" alt="X"></a></li>
             <li><a href="https://www.facebook.com/pages/University-of-Utah-Department-of-Mathematics/912539148811183?fref=ts"><img src="assets/social/facebook.svg" alt="Facebook"></a></li>
             <li><a href="https://www.instagram.com/universityofutah/"><img src="assets/social/instagram.svg" alt="Instagram"></a></li>

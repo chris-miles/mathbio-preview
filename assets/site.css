@@ -16,15 +16,16 @@ button,summary {cursor:pointer;font:inherit}
 button {background:transparent;color:white;border:0;padding:.75rem}
 button:focus-visible {background:#be0000}
 @media (hover:hover){button:hover {background:#be0000}}
-header {padding-top:80px}
+header {position:sticky;top:0;z-index:2}
 .mast,footer,dialog {background:black;color:white}
 .mast,.unit,.crumbs {display:flex;align-items:center}
-.mast {position:fixed;inset:0 0 auto;z-index:2;box-shadow:0 10px 20px #0003}
+.mast {box-shadow:0 10px 20px #0003}
 .mast a,dialog a,footer a {color:white}
 .mast a,dialog a,.crumbs a {text-decoration:none}
 .mast img {display:block}
 .logo {display:block;width:150px;height:50px;margin:15px 20px;background:url(utah.svg) left center/contain no-repeat}
 .unit {border-left:1px solid #4a4241;margin-left:-1px;padding-left:25px;flex-direction:column;align-items:start;justify-content:center;min-height:50px;text-transform:uppercase;font:700 1.3rem/1 Industry,Arial,sans-serif}
+.unit a,.crumbs a {display:flex;align-items:center;min-height:24px}
 .unit a+a {font:600 .9rem/1 myriad-pro,Arial,sans-serif;color:#a09898;letter-spacing:1px;margin-top:5px}
 #search {margin-left:auto;padding:0 20px;flex:0 0 64px;height:80px}
 #open {flex:0 0 70px;height:80px;padding:0 15px}
@@ -53,6 +54,7 @@ details[open]>summary:after {transform:rotate(225deg);margin-top:6px}
 .shell {max-width:1376px;margin:auto;padding:0 48px 4rem;display:grid;grid-template-columns:256px minmax(0,896px)}
 .shell {align-items:start;padding-top:2rem}
 .local {margin-right:2rem}
+#section-links,#section-links ul,#section-links li {list-style:none;padding:0;margin:0}
 #section-links {border-left:1px solid var(--line)}
 .local a,#section-toggle {
  display:flex;align-items:center;min-height:46px;padding:.6rem 1rem;
@@ -65,7 +67,7 @@ details[open]>summary:after {transform:rotate(225deg);margin-top:6px}
 .local .subitem {position:relative;padding:.45rem .35rem .45rem 2.6rem;font-size:1rem;min-height:38px}
 .local .subitem:before,.local .subitem:after {content:"";position:absolute;left:1.5rem;border-left:1px solid #ad9e9b}
 .local .subitem:before {top:0;bottom:50%;width:.65rem;border-bottom:1px solid #ad9e9b}
-.local .subitem:has(+ .subitem):after {top:50%;bottom:0}
+.local li:not(:last-child)>.subitem:after {top:50%;bottom:0}
 #section-toggle {justify-content:space-between}
 #section-toggle[aria-expanded=true]:after {transform:rotate(225deg);margin-bottom:-4px}
 #section-toggle:after {content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 0 4px 8px}
@@ -174,8 +176,7 @@ li+li {margin-top:.4rem}
  .welcome img {height:90px;margin:auto}
  .topic h2 {font-size:1.35rem}
  .gallery {grid-template-columns:1fr 1fr;gap:1rem}
- header {padding-top:0}
- .mast {position:relative}
+ header {position:static}
  :root {scroll-padding-top:1rem}
  .crumbs {font-size:.8rem;gap:.25rem}
  .crumbs a:after {margin-left:.25rem}
