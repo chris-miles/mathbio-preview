@@ -308,6 +308,11 @@ li+li {margin-top:.4rem}
 .rotation td {color:#524c49}
 .contacts+p {margin-top:1rem}
 
+.connect {display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 2rem;margin-top:1.75rem;padding-top:1rem;border-top:1px solid var(--line)}
+.connect h2 {font:600 1rem/1.35 myriad-pro,Arial,sans-serif;margin:0 0 .2rem}
+.connect p {font-size:.94rem;line-height:1.45;color:#524c49}
+@media(max-width:800px){.connect {grid-template-columns:1fr}}
+
 @media (forced-colors:active){
  .calendar span {display:inline}
  /* White artwork needs a dark backing in both light and dark system themes. */
